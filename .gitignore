@@ -1,0 +1,6 @@
+# Local scan results from PhishGuard
+scan_history.json
+
+# Python cache
+__pycache__/
+*.pyc
